@@ -1,5 +1,7 @@
 # cf-vless — 极简、透明、可读的 Cloudflare VLESS Worker
 
+[简体中文](README.md) | [English](README.en.md) | [فارسی](README.fa.md) | [Русский](README.ru.md)
+
 > 专为 **FlClash（ClashMeta / Mihomo）** 与现代 Cloudflare 技术栈（**`cf` CLI 1.4.0 + Secrets Store**）打造的极简 **`VLESS + WebSocket + TLS`** 实现。
 >
 > **不混淆、不藏私、不依赖第三方订阅转换，打包仅 ~14 KiB（gzip ~5 KiB），每一个字节你都能自己看懂和审计。**
