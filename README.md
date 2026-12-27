@@ -153,3 +153,10 @@ https://<你的域名>/<你的UUID>/clash
 - [EDtunnel](https://github.com/3Kmfi6HP/EDtunnel)
 - [Cloudflare-vless-trojan](https://github.com/yonggekkk/Cloudflare-vless-trojan)
 - [Cloudflare `cf` CLI & Secrets Store Docs](https://developers.cloudflare.com/cf/)
+
+---
+
+## 开源协议
+
+本项目采用 [MIT License](LICENSE) 开源。
+
